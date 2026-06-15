@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-03-07 13:06+1100\n"
-"PO-Revision-Date: 2026-06-15 04:31+0000\n"
+"PO-Revision-Date: 2026-06-15 07:48+0000\n"
 "Last-Translator: NF <rkavt@smartprojects.ge>\n"
 "Language-Team: Georgian <http://weblate.sugarlabs.org/projects/"
 "sugar-activities/get-books/ka/>\n"
@@ -144,7 +144,7 @@ msgstr ""
 
 #: GetIABooksActivity.py:1079
 msgid "Ok"
-msgstr ""
+msgstr "Ok"
 
 #: listview.py:35
 msgid "Title"
