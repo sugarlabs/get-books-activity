@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-03-07 13:06+1100\n"
-"PO-Revision-Date: 2026-06-15 07:48+0000\n"
+"PO-Revision-Date: 2026-06-15 16:05+0000\n"
 "Last-Translator: NF <rkavt@smartprojects.ge>\n"
 "Language-Team: Georgian <http://weblate.sugarlabs.org/projects/"
 "sugar-activities/get-books/ka/>\n"
@@ -32,7 +32,7 @@ msgstr ""
 #: GetIABooksActivity.py:247 GetIABooksActivity.py:481
 #: GetIABooksActivity.py:485 GetIABooksActivity.py:620
 msgid "Catalogs"
-msgstr ""
+msgstr "კატალოგები"
 
 #: GetIABooksActivity.py:261
 msgid "Any language"
@@ -53,7 +53,7 @@ msgstr ""
 
 #: GetIABooksActivity.py:538
 msgid "Format:"
-msgstr ""
+msgstr "ფორმატი:"
 
 #: GetIABooksActivity.py:551
 msgid "Get Book"
@@ -69,23 +69,23 @@ msgstr ""
 
 #: GetIABooksActivity.py:662
 msgid "Title:\t\t"
-msgstr ""
+msgstr "სათაური:\t\t"
 
 #: GetIABooksActivity.py:664
 msgid "Author:\t\t"
-msgstr ""
+msgstr "ავტორი:\t\t"
 
 #: GetIABooksActivity.py:668
 msgid "Summary:\t"
-msgstr ""
+msgstr "შეჯამება:\t"
 
 #: GetIABooksActivity.py:677
 msgid "Language:\t"
-msgstr ""
+msgstr "ენა:\t"
 
 #: GetIABooksActivity.py:678
 msgid "Publisher:\t"
-msgstr ""
+msgstr "გამომცემელი:\t"
 
 #: GetIABooksActivity.py:808
 msgid "You must enter at least 3 letters."
@@ -152,15 +152,15 @@ msgstr "სათაური"
 
 #: listview.py:37
 msgid "Author"
-msgstr ""
+msgstr "ავტორი"
 
 #: listview.py:39
 msgid "Publisher"
-msgstr ""
+msgstr "გამომცემელი"
 
 #: listview.py:41
 msgid "Language"
-msgstr ""
+msgstr "ენა"
 
 #: listview.py:43
 msgid "Publish Date"
