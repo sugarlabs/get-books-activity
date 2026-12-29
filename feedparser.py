@@ -3593,7 +3593,10 @@ def convert_to_utf8(http_headers, data):
     content_type_params = content_type_message.get_params() or [('', '')]
     http_content_type = content_type_params[0][0] or ''
     params = {name.lower(): value for name, value in content_type_params[1:]}
-    http_encoding = params.get('charset', '').replace("'", "")
+    http_encoding = params.get('charset', '')
+    if isinstance(http_encoding, tuple):
+        http_encoding = http_encoding[-1]
+    http_encoding = http_encoding.replace("'", "")
     if not isinstance(http_encoding, str):
         http_encoding = http_encoding.decode('utf-8', 'ignore')
 
