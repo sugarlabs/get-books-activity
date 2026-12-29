@@ -130,7 +130,7 @@ ACCEPTABLE_URI_SCHEMES = (
 #ACCEPTABLE_URI_SCHEMES = ()
 
 # ---------- required modules (should come with any Python distribution) ----------
-import cgi
+from email.message import Message
 import codecs
 import copy
 import datetime
@@ -3588,7 +3588,11 @@ def convert_to_utf8(http_headers, data):
     # XML declaration encoding, and HTTP encoding, following the
     # heuristic defined in RFC 3023.
     http_content_type = http_headers.get('content-type') or ''
-    http_content_type, params = cgi.parse_header(http_content_type)
+    content_type_message = Message()
+    content_type_message['content-type'] = http_content_type
+    content_type_params = content_type_message.get_params() or [('', '')]
+    http_content_type = content_type_params[0][0] or ''
+    params = {name.lower(): value for name, value in content_type_params[1:]}
     http_encoding = params.get('charset', '').replace("'", "")
     if not isinstance(http_encoding, str):
         http_encoding = http_encoding.decode('utf-8', 'ignore')
